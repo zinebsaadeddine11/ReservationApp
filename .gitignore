@@ -1,0 +1,9 @@
+target/
+logs.txt
+*.csv
+*.dat
+ReservationDB.sql
+*.backup
+*.dump
+.idea/
+*.iml
